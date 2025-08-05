@@ -1,0 +1,12 @@
+input {
+    width: 300px;
+}
+textarea {
+    width: 300px
+}
+button {
+    background-color: rgb(58, 128, 0);
+    color: white;
+    width: 300px;
+    border-radius: 4px;
+}

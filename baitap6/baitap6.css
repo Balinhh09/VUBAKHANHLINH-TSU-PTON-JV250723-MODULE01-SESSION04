@@ -1,0 +1,11 @@
+* {
+    text-align: center;
+    background-color: rgb(241, 236, 205);
+}
+h1 {
+    color:rgb(8, 8, 103)
+}
+button:hover {
+    background-color: rgb(4, 49, 4);
+    color: white;
+}
